@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9a094d22_6976a497",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-04-20T19:00:53Z",
+      "side": 1,
+      "message": "Can we remove this comment? It\u0027s not relevant for Fuchsia.",
+      "range": {
+        "startLine": 10,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 25
+      },
+      "revId": "88fec373eeca03899e4e90afbad3ab9ab6124e78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "99425ead_de5f11e7",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-04-20T19:00:53Z",
+      "side": 1,
+      "message": "Do we need this?",
+      "range": {
+        "startLine": 90,
+        "startChar": 0,
+        "endLine": 92,
+        "endChar": 3
+      },
+      "revId": "88fec373eeca03899e4e90afbad3ab9ab6124e78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "29c68330_73fd1010",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 93,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-04-20T19:00:53Z",
+      "side": 1,
+      "message": "This is always true on Fuchsia.",
+      "range": {
+        "startLine": 93,
+        "startChar": 6,
+        "endLine": 93,
+        "endChar": 14
+      },
+      "revId": "88fec373eeca03899e4e90afbad3ab9ab6124e78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "491f81dd_29d139bb",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-04-20T19:00:53Z",
+      "side": 1,
+      "message": "This is always true on Fuchsia.",
+      "range": {
+        "startLine": 106,
+        "startChar": 6,
+        "endLine": 106,
+        "endChar": 14
+      },
+      "revId": "88fec373eeca03899e4e90afbad3ab9ab6124e78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2549e0ac_e4ca5954",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 122,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-04-20T19:00:53Z",
+      "side": 1,
+      "message": "These don\u0027t exist on Fuchsia.",
+      "range": {
+        "startLine": 121,
+        "startChar": 0,
+        "endLine": 122,
+        "endChar": 61
+      },
+      "revId": "88fec373eeca03899e4e90afbad3ab9ab6124e78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98a384a2_b1362707",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 128,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-04-20T19:00:53Z",
+      "side": 1,
+      "message": "This is always true on Fuchsia.",
+      "range": {
+        "startLine": 128,
+        "startChar": 19,
+        "endLine": 128,
+        "endChar": 27
+      },
+      "revId": "88fec373eeca03899e4e90afbad3ab9ab6124e78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
