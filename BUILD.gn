@@ -101,6 +101,8 @@ if (use_opus_x86_optimization) {
     ]
 
     cflags = [ "-msse4.1" ]
+
+    configs += [ "//build/config:Wno-conversion" ]
   }
   # TODO(dalecurtis): If libopus ever adds AVX support, add an opus_avx block.
 }
@@ -368,5 +370,7 @@ static_library("opus") {
       "silk/float/wrappers_FLP.c",
     ]
   }
+
+  configs += [ "//build/config:Wno-conversion" ]
 }
 
