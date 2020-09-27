@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b160d3dd_99807bf5",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-09-27T04:06:31Z",
+      "side": 1,
+      "message": "Opus is an external project which we\u0027re unlikely to fix so I\u0027d use `-Wno-conversion` directly.",
+      "revId": "4b308508f522a8ab2006e76af5401ea95769abec",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "133dfd3f_2c09a183",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-09-27T04:06:31Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "4b308508f522a8ab2006e76af5401ea95769abec",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
