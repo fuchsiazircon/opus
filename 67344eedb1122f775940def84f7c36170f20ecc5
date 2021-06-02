@@ -16,6 +16,24 @@
       "message": "dalesat@ would be good to add here too",
       "revId": "67344eedb1122f775940def84f7c36170f20ecc5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebb26ac7_ac94d9e7",
+        "filename": "OWNERS",
+        "patchSetId": 2
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 48504
+      },
+      "writtenOn": "2021-06-02T18:00:11Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "afe4061c_3a5b27c9",
+      "revId": "67344eedb1122f775940def84f7c36170f20ecc5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
