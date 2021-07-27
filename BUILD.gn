@@ -372,5 +372,6 @@ static_library("opus") {
   }
 
   configs += [ "//build/config:Wno-conversion" ]
+  configs += [ "//build/config:Wno-unused-but-set-parameter" ]
 }
 
